@@ -18,6 +18,7 @@ var versions = []string{
 	"006_required_media_keys",
 	"007_description_en",
 	"008_more_commands",
+	"009_lui_description",
 }
 
 //go:embed sql/*.sql
